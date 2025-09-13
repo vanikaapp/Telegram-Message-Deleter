@@ -1,6 +1,39 @@
+# Environment variables (contains sensitive API keys)
 .env
-settings.env
-config.yml
-.vscode
+
+# Telegram session files
+*.session
+
+# Temporary data files
+*.json
+telegram_user_chats.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# IDE files
+.vscode/
 .idea/
-lib/ta-lib/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.backup
